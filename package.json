@@ -1,0 +1,35 @@
+{
+  "name": "cardano-tx-stress",
+  "version": "0.1.0",
+  "description": "Seeded Cardano wallet generator, delta-debugging failure reducer, alternative coin-selection solver, and multi-SDK builder comparator for CI.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "cardano-tx-stress": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node src/cli.mjs compare --seed 42"
+  },
+  "keywords": [
+    "cardano",
+    "coin-selection",
+    "stress-testing",
+    "property-testing",
+    "shrinking",
+    "utxo",
+    "ci"
+  ],
+  "author": "MeshFrontLab",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
